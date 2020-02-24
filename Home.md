@@ -6,4 +6,4 @@ This is where we supposed to write down info about our daily scrum meetings.
 
 ### But I hope i'll see soon:)
 
-And after saving the page i basically saw what these headers are 💯 👍 
+And after saving the page i basically saw what these headers are for 💯 👍 
